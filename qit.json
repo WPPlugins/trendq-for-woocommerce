@@ -1,0 +1,13 @@
+{
+  "activation": {
+    "visitPages": {
+      "TrendQ Home": "wp-admin/admin.php?page=trendq-for-woocommerce",
+      "TrendQ Plan": "wp-admin/admin.php?page=trendq-for-woocommerce-plan",
+      "TrendQ Trends": "wp-admin/admin.php?page=trendq-for-woocommerce-trends",
+      "TrendQ History": "wp-admin/admin.php?page=trendq-for-woocommerce-history",
+      "TrendQ Settings": "wp-admin/admin.php?page=trendq-for-woocommerce-app",
+      "TrendQ Plans": "wp-admin/admin.php?page=trendq-for-woocommerce-plans",
+      "TrendQ Connection": "wp-admin/admin.php?page=trendq-for-woocommerce-connection"
+    }
+  }
+}
